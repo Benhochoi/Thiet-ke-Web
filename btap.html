@@ -12,36 +12,22 @@
     <p id="output"></p>
 
     <script>
-        /*JAVASCRIPT*/
 
-        // Tạo biến
-        let fullName = "Dao Nguyen Chien"; // viết không dấu
+        let fullName = "Dao Nguyen Chien";
         let studentId = "27A4042916";
-
-        // Tách tên
         let nameParts = fullName.split(" ");
         let firstName = nameParts[nameParts.length - 1];
         let lastName = nameParts[0];
         let middleName = nameParts.slice(1, -1).join("");
-
-        // Tạo email
         let email = firstName + lastName[0] + middleName[0] + "." + studentId.toLowerCase() + "@hvnh.edu.vn";
-
-        // Lấy khóa học (2 số đầu)
         let coursePeriod = studentId.substring(0, 2);
-
-        // Lấy khoa (ký tự thứ 3)
         let faculty = studentId.charAt(2);
-
-        // Tính tổng 4 số cuối
         let last4Digits = studentId.slice(-4);
         let sum = 0;
-
         for (let i = 0; i < last4Digits.length; i++) {
             sum += parseInt(last4Digits[i]);
         }
 
-        // In kết quả
         document.getElementById("output").innerHTML =
             "Email: " + email + "<br>" +
             "Xin chào " + fullName +
